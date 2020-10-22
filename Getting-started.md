@@ -1,17 +1,17 @@
-The **nissanleaf-lgsvl** repository contains two main folders and a _Json_ file:
-<ul style="list-style-type:circle>
+The <b>nissanleaf-lgsvl</b> repository contains two main folders and a <i>Json</i> file:
+<ul style="list-style-type:circle">
 <li>AssetBundles/Vehicles/vehicle_NissanLeaf</li>
 <li>NissanLeaf</li>
 <li>NissanLeafSensors.json</li>
 </ul>
 
-The folder named _AssetBundles_ contains a prebuilt Nissan Leaf model with our sensor configuration included as one mesh. The model was built for ****LGSVL 2020.06****. The _NissanLeaf_ folder contains the Unity vehicle asset created for our Nissan Leaf vehicle. 
+The folder named <i>AssetBundles</i> contains a prebuilt Nissan Leaf model with our sensor configuration included as one mesh. The model was built for <b>LGSVL 2020.06</b>. The <i>NissanLeaf</i> folder contains the Unity vehicle asset created for our Nissan Leaf vehicle. 
 
 <h2>1. Using the prebuilt Nissan Leaf vehicle</h2>
 <ul style="list-style-type:circle">
-<li>Download and install **<a href=https://github.com/lgsvl/simulator/tree/release-2020.06>LGSVL 2020.06</a>**</li>
-<li>Clone the **nissanleaf-lgsvl** repository</li>
-<li>Copy the _Vehicles/vehicle_NissanLeaf_ folder structure into your _<LGSVl_install_path>/simulator/AssetBundles_ folder</li>
-<li>Launch _simulator.exe_. When prompted, click _Open Browser..._</li>
-<li>In the browser window, choose the _Vehicles_ tab. Click _Add new_</li>
+<li>Download and install <b><a href=https://github.com/lgsvl/simulator/tree/release-2020.06>LGSVL 2020.06</a></b></li>
+<li>Clone the <b>nissanleaf-lgsvl</b> repository</li>
+<li>Copy the _Vehicles/vehicle_NissanLeaf_ folder structure into your <i><LGSVl_install_path>/simulator/AssetBundles</i> folder</li>
+<li>Launch <i>simulator.exe</i>. When prompted, click <i>Open Browser...</i></li>
+<li>In the browser window, choose the <i>Vehicles</i> tab. Click <i>Add new</i></li>
 </ul>
