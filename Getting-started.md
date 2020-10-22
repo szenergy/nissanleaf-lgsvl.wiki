@@ -14,4 +14,5 @@ The folder named <i>AssetBundles</i> contains a prebuilt Nissan Leaf model with 
 <li>Copy the _Vehicles/vehicle_NissanLeaf_ folder structure into your <i><LGSVl_install_path>/simulator/AssetBundles</i> folder</li>
 <li>Launch <i>simulator.exe</i>. When prompted, click <i>Open Browser...</i></li>
 <li>In the browser window, choose the <i>Vehicles</i> tab. Click <i>Add new</i></li>
+<li>Enter a custom vehicle name, preferably <i>NissanLeaf</i>. Enter the previously downloaded and relocated <i>vehicle_NissanLeaf</i> file's local path.</i>
 </ul>
