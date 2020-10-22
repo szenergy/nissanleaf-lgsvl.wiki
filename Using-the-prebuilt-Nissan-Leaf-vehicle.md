@@ -7,6 +7,8 @@ The prebuilt Nissan Leaf vehicle makes it possible to get the Nissan Leaf simula
 <li>Launch <i>simulator.exe</i>. When prompted, click <i>Open Browser...</i></li>
 <li>In the browser window, choose the <i>Vehicles</i> tab. Click <i>Add new</i></li>
 <li>Enter a custom vehicle name, preferably <i>NissanLeaf</i>. Enter the previously downloaded and relocated <i>vehicle_NissanLeaf</i> file's local path.</i></li>
+</ul>
 <img src=https://github.com/szenergy/nissanleaf-lgsvl/blob/main/Figures/NewVehicleFigure.jpg height="215" width="334" class="center" />
+<ul style="list-style-type:circle">
 <li>Click <i>Submit</i>. The vehicle should appear with a green <i>Valid</i> marking in the left bottom corner.</li>
 </ul>
