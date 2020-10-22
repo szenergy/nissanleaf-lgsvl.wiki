@@ -1,4 +1,3 @@
-<h3>Getting Started</h3>
 The _nissanleaf-lgsvl_ repository contains two main folders: 
 * AssetBundles/Vehicles/vehicle_NissanLeaf
 * NissanLeaf
