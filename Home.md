@@ -5,3 +5,5 @@ Welcome to the nissanleaf-lgsvl wiki!
 [![](NissanLeafLGSVLvideo01.png)](https://www.youtube.com/watch?v=EH_U3JtfVO4)
 
 ![](NissanLeafLGSVLloop02.gif)
+
+![](NissanLeafLGSVL04.png)
